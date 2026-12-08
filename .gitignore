@@ -1,0 +1,8 @@
+out/
+*.class
+.vscode/
+.idea/
+*.iml
+web/node_modules/
+web/dist/
+web/.vite/
